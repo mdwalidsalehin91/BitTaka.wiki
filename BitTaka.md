@@ -1,0 +1,1 @@
+Welcome to the BitTaka. This is First Bangladeshi Crypto Currency, which is adjusted with Bitcoin network. It will also Play with other Crypto Currency and Other Blockchain technology. Our currency Made for All Sector, where Crypto Currency will Transact. From Government To Private sector will be adopt this currency.
